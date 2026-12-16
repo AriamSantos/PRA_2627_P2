@@ -1,4 +1,4 @@
-all: bin/testTableEntry
+all: bin/testTableEntry bin/testHashTable bin/testBSTree bin/testBSTreeDict
 
 bin/testTableEntry: testTableEntry.cpp TableEntry.h
 	mkdir -p bin
@@ -18,6 +18,9 @@ bin/testBSTreeDict: testBSTreeDict.cpp BSTreeDict.h BSTree.h BSNode.h Dict.h Tab
 
 test: all
 	./bin/testTableEntry
+	./bin/testHashTable
+	./bin/testBSTree
+	./bin/testBSTreeDict
 
 clean:
 	rm -rf *.o *.gch *.pch bin
